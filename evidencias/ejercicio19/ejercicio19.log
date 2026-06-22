@@ -1,0 +1,38 @@
+--------------------------------------
+2026-06-18T11:58:12.351882100 Inicio de prueba
+Página Demoblaze abierta
+Producto Samsung galaxy s6 seleccionado
+Página del producto capturada
+Botón Add to cart capturado
+Botón Add to cart presionado
+Alerta detectada
+Texto alerta: Product added
+ERROR: unexpected alert open: {Alert text : Product added}
+  (Session info: chrome=149.0.7827.115): Product added
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b71f3ebf058a050ac6ca505c3033a04c, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\USUARIO\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51633}, goog:processID: 19016, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51633/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b71f3ebf058a050ac6ca505c3033a04c
+--------------------------------------
+2026-06-18T12:01:36.638734800 Inicio de prueba
+Página Demoblaze abierta
+ERROR: Expected condition failed: waiting for element to be clickable: By.linkText: Samsung galaxy s6 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\USUARIO\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55670}, goog:processID: 8736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55670/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ec150100afa912c6e0a208336e1eb689
+--------------------------------------
+2026-06-18T12:03:28.334164500 Inicio de prueba
+Página Demoblaze abierta
+Producto Samsung galaxy s6 seleccionado
+Página del producto capturada
+Botón Add to cart capturado
+Botón Add to cart presionado
+Alerta detectada
+Texto alerta: Product added
+Alerta aceptada
+Captura realizada después de aceptar la alerta
+2026-06-18T12:03:40.840992500 Fin de prueba
